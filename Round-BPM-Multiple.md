@@ -1,6 +1,6 @@
 The Round BPM Multiple value forces the values of each BPM chip to be rounded to the nearest multiple of the specified value.
 
-Supports any number, but make sure to use a number that goes evenly into whole numbers such as numbers that end in 5 or powers of 10.
+Supports any number greater than 0, but make sure to use a number that goes evenly into whole numbers such as numbers that end in 5 or powers of 10.
 
 Note: Values too small will have major deviation in actual BPM due to how DTXmania interprets BPM chips (actual beats tend to be ahead of the bgm).
 
