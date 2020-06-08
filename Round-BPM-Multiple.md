@@ -1,4 +1,4 @@
-The Round BPM Multiple value forces the values of each BPM chip to be rounded to be a multiple of the specified value.
+The Round BPM Multiple value forces the values of each BPM chip to be rounded to the nearest multiple of the specified value.
 
 Supports any number, but make sure to use a number that evenly goes into whole numbers such as numbers that end in 5.
 
