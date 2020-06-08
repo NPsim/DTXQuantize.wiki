@@ -1,3 +1,5 @@
+### (DEPRECATED) No longer an option in versions 1.1 and up
+
 The Round BPM value forces the values of each BPM chip to be rounded to the specified length.
 This value must be a whole number and may be negative.
 
